@@ -1,0 +1,14 @@
+# DemandIQ runtime dependencies - exact versions this release was developed and tested with (Python 3.12).
+# Python 3.11 or newer is required (pandas 3 / numpy 2).
+streamlit==1.68.0
+pandas==3.0.6
+numpy==2.5.4
+plotly==7.2.0
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+xgboost==3.4.1
+openpyxl==3.1.5
+xlsxwriter==3.2.9
+reportlab==5.0.1
+matplotlib==3.11.2

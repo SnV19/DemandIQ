@@ -1,0 +1,6 @@
+# Development / testing tools (install on top of the runtime requirements)
+-r requirements.txt
+pytest==9.2.0
+pypdf==6.17.0
+# Optional, only for tests/test_browser_e2e.py (then run: python -m playwright install chromium)
+# playwright==1.63.0
