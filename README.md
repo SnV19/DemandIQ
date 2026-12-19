@@ -14,6 +14,10 @@ reproducible dataset for demonstrating and testing the platform without
 exposing confidential customer or business information. Results from
 this sample are illustrative, not claims about an actual retailer.
 
+
+**Live Demo:** [Try DemandIQ](https://demandi-q.streamlit.app/)
+
+
 ## Features
 
 -   **Data upload and validation:** CSV/XLSX support, automatic and
